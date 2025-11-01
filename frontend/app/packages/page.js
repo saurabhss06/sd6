@@ -46,7 +46,8 @@ export default function Packages() {
         t('packages.goldFeature8'),
         t('packages.goldFeature9'),
         t('packages.goldFeature10'),
-        t('packages.goldFeature11')
+        t('packages.goldFeature11'),
+        t('packages.goldFeature12')
       ],
       gradient: "from-yellow-400 to-yellow-600",
       bgGradient: "from-yellow-50 to-yellow-100"
