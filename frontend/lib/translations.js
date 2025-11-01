@@ -637,6 +637,7 @@ const translations = {
       platinumFeature7: 'व्हाट्सअॅप इंटिग्रेशन',
       platinumFeature8: 'मेल इंटिग्रेशन (व्यावसायिक डिझाइन समाविष्ट)',
       platinumFeature9: 'सोशल मीडिया इंटिग्रेशन',
+      platinumFeature10: 'संपर्क फॉर्म इंटिग्रेशन',
       customSolutionTitle: 'सानुकूल सोल्यूशन हवे आहे?',
       customSolutionDesc: 'विशिष्ट आवश्यकता आहेत? आम्ही तुमच्या अद्वितीय व्यावसायिक गरजांनुसार सानुकूल पॅकेज तयार करू शकतो.',
       contactUs: 'संपर्क साधा',
