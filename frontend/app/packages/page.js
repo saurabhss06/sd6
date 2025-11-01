@@ -24,8 +24,7 @@ export default function Packages() {
         t('packages.silverFeature4'),
         t('packages.silverFeature5'),
         t('packages.silverFeature6'),
-        t('packages.silverFeature7'),
-        t('packages.silverFeature8')
+        t('packages.silverFeature7')
       ],
       gradient: "from-gray-400 to-gray-600",
       bgGradient: "from-gray-50 to-gray-100"
@@ -46,7 +45,8 @@ export default function Packages() {
         t('packages.goldFeature7'),
         t('packages.goldFeature8'),
         t('packages.goldFeature9'),
-        t('packages.goldFeature10')
+        t('packages.goldFeature10'),
+        t('packages.goldFeature11')
       ],
       gradient: "from-yellow-400 to-yellow-600",
       bgGradient: "from-yellow-50 to-yellow-100"
