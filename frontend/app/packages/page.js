@@ -24,7 +24,8 @@ export default function Packages() {
         t('packages.silverFeature4'),
         t('packages.silverFeature5'),
         t('packages.silverFeature6'),
-        t('packages.silverFeature7')
+        t('packages.silverFeature7'),
+        t('packages.silverFeature8')
       ],
       gradient: "from-gray-400 to-gray-600",
       bgGradient: "from-gray-50 to-gray-100"
@@ -44,7 +45,8 @@ export default function Packages() {
         t('packages.goldFeature6'),
         t('packages.goldFeature7'),
         t('packages.goldFeature8'),
-        t('packages.goldFeature9')
+        t('packages.goldFeature9'),
+        t('packages.goldFeature10')
       ],
       gradient: "from-yellow-400 to-yellow-600",
       bgGradient: "from-yellow-50 to-yellow-100"
@@ -63,7 +65,8 @@ export default function Packages() {
         t('packages.platinumFeature5'),
         t('packages.platinumFeature6'),
         t('packages.platinumFeature7'),
-        t('packages.platinumFeature8')
+        t('packages.platinumFeature8'),
+        t('packages.platinumFeature9')
       ],
       gradient: "from-purple-400 to-purple-600",
       bgGradient: "from-purple-50 to-purple-100"
