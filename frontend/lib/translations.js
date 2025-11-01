@@ -203,6 +203,7 @@ const translations = {
       platinumFeature7: 'WhatsApp Integration',
       platinumFeature8: 'Mail Integration (Professional design included)',
       platinumFeature9: 'Social Media Integration',
+      platinumFeature10: 'Contact Form Integration',
       customSolutionTitle: 'Need a Custom Solution?',
       customSolutionDesc: "Have specific requirements? We can create a custom package tailored to your unique business needs.",
       contactUs: 'Contact Us',
