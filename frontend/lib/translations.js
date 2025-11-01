@@ -410,6 +410,7 @@ const translations = {
       goldFeature9: 'गूगल मैप्स इंटीग्रेशन',
       goldFeature10: 'डार्क मोड इंटीग्रेशन',
       goldFeature11: 'सोशल मीडिया इंटीग्रेशन',
+      goldFeature12: 'संपर्क फॉर्म इंटीग्रेशन',
       platinumFeature1: 'मुफ्त डोमेन (.in या .com)',
       platinumFeature2: '1 साल मुफ्त होस्टिंग',
       platinumFeature3: 'मुफ्त SSL सर्टिफिकेट (सुरक्षित ब्राउज़िंग के लिए)',
