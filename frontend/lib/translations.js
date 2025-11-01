@@ -193,6 +193,7 @@ const translations = {
       goldFeature9: 'Google Maps Integration',
       goldFeature10: 'Dark Mode Integration',
       goldFeature11: 'Social Media Integration',
+      goldFeature12: 'Contact Form Integration',
       platinumFeature1: 'Free Domain (.in or .com)',
       platinumFeature2: '1 Year Free Hosting',
       platinumFeature3: 'Free SSL Certificate (for secure browsing)',
