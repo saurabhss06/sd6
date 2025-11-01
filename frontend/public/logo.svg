@@ -1,0 +1,36 @@
+<svg width="280" height="60" viewBox="0 0 280 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icon with arrows in site colors -->
+  <g transform="translate(0, 5)">
+    <!-- Top-right arrow (Primary Blue) -->
+    <path d="M35 10 L45 5 L45 15 C45 20 40 25 35 25 L30 25 L35 20 L35 10Z" fill="#0052CC"/>
+    
+    <!-- Bottom-right arrow (Secondary Teal) -->
+    <path d="M45 35 L45 45 L35 40 C30 38 25 33 25 28 L25 23 L30 28 L45 35Z" fill="#00C2A8"/>
+    
+    <!-- Bottom-left arrow (Primary Blue with gradient) -->
+    <path d="M15 40 L5 45 L5 35 C5 30 10 25 15 25 L20 25 L15 30 L15 40Z" fill="url(#blueGradient)"/>
+    
+    <!-- Top-left arrow (Teal with gradient) -->
+    <path d="M5 15 L5 5 L15 10 C20 12 25 17 25 22 L25 27 L20 22 L5 15Z" fill="url(#tealGradient)"/>
+    
+    <!-- Center connecting element -->
+    <circle cx="25" cy="25" r="4" fill="#0052CC" opacity="0.3"/>
+  </g>
+  
+  <!-- Company name -->
+  <text x="65" y="37" font-family="Poppins, sans-serif" font-size="22" font-weight="700" fill="#0052CC">shreeja</text>
+  <text x="155" y="37" font-family="Poppins, sans-serif" font-size="22" font-weight="600" fill="#00C2A8">digi</text>
+  <text x="205" y="37" font-family="Poppins, sans-serif" font-size="22" font-weight="600" fill="#0052CC">tech</text>
+  
+  <!-- Gradients -->
+  <defs>
+    <linearGradient id="blueGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0052CC;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3B82F6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="tealGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00C2A8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#14B8A6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+</svg>

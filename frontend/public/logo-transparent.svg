@@ -1,0 +1,51 @@
+<svg width="300" height="60" viewBox="0 0 300 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Recreated logo with transparency based on the original design -->
+  
+  <!-- Define gradients matching the original logo colors -->
+  <defs>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1E90FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4169E1;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00CED1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#20B2AA;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF8C00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="pinkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF69B4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF1493;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Symbol - Four arrows forming S shape -->
+  <g transform="translate(5, 10)">
+    <!-- Top-right arrow (Blue) -->
+    <path d="M 30 5 Q 40 0 45 5 L 48 8 Q 48 18 40 25 L 35 30 Q 28 28 25 20 L 25 10 Q 27 7 30 5 Z" 
+          fill="url(#blueGrad)" opacity="0.95"/>
+    
+    <!-- Bottom-right arrow (Cyan/Teal) -->
+    <path d="M 45 32 Q 50 35 48 42 L 45 45 Q 35 50 28 45 L 25 42 Q 23 35 28 30 L 35 25 Q 42 28 45 32 Z" 
+          fill="url(#cyanGrad)" opacity="0.95"/>
+    
+    <!-- Bottom-left arrow (Orange) -->
+    <path d="M 20 45 Q 10 50 5 45 L 2 42 Q 2 32 10 25 L 15 20 Q 22 22 25 30 L 25 40 Q 23 43 20 45 Z" 
+          fill="url(#orangeGrad)" opacity="0.95"/>
+    
+    <!-- Top-left arrow (Pink/Red) -->
+    <path d="M 5 18 Q 0 15 2 8 L 5 5 Q 15 0 22 5 L 25 8 Q 27 15 22 20 L 15 25 Q 8 22 5 18 Z" 
+          fill="url(#pinkGrad)" opacity="0.95"/>
+    
+    <!-- Center connecting circle -->
+    <circle cx="25" cy="25" r="3.5" fill="#4169E1" opacity="0.6"/>
+  </g>
+  
+  <!-- Company name text -->
+  <text x="65" y="38" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="currentColor" opacity="0.95">shreejadigitech</text>
+</svg>
