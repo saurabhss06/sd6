@@ -67,7 +67,8 @@ export default function Packages() {
         t('packages.platinumFeature6'),
         t('packages.platinumFeature7'),
         t('packages.platinumFeature8'),
-        t('packages.platinumFeature9')
+        t('packages.platinumFeature9'),
+        t('packages.platinumFeature10')
       ],
       gradient: "from-purple-400 to-purple-600",
       bgGradient: "from-purple-50 to-purple-100"
