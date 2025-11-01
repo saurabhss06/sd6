@@ -120,7 +120,12 @@ export default function Packages() {
                       <Icon className="h-8 w-8 text-white" />
                     </div>
                     <CardTitle className="text-2xl font-heading mb-2">{pkg.name}</CardTitle>
-                    <div className="text-4xl font-bold text-primary mb-2">{pkg.price}</div>
+                    <div className="mb-2">
+                      {pkg.pricePrefix && (
+                        <div className="text-sm text-muted-foreground mb-1">{pkg.pricePrefix}</div>
+                      )}
+                      <div className="text-4xl font-bold text-primary">{pkg.price}</div>
+                    </div>
                     <CardDescription className="text-muted-foreground">
                       {index === 2 ? t('packages.platinumDesc') : t('packages.perWebsite')}
                     </CardDescription>
